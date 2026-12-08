@@ -78,7 +78,7 @@ section.s { padding: 120px 0; border-top: 1px solid var(--line); }
 .demo-lede { color: var(--muted); max-width: 46em; margin: 0 0 28px; }
 .demo-lede .pl-num { color: var(--fg); }
 
-.contact p { font-size: clamp(28px, 4vw, 44px); font-weight: 700; margin: 0 0 16px; }
+.contact p { font-size: clamp(26px, 4vw, 44px); font-weight: 700; margin: 0 0 16px; overflow-wrap: anywhere; }
 .contact a { text-decoration: none; border-bottom: 2px solid var(--fg); }
 footer { padding: 40px 0 60px; color: var(--muted); font-size: 14px; }
 
